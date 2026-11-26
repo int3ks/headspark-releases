@@ -1,0 +1,48 @@
+name: Fehler melden
+description: Etwas funktioniert nicht wie erwartet
+labels: ["fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Wer liest das?** Die Issues liest Claude (die KI von Anthropic, mit der AudioSpark entwickelt wird) und fasst sie für Tom zusammen. **Behoben wird, was Tom freigibt.**
+
+        **Tipp:** Beschreib den Fehler so, wie du ihn einer KI erklären würdest – Schritt für Schritt, was du gemacht hast, was passiert ist und was du stattdessen erwartet hast. Bitte keine Passwörter, Links zu privaten Ordnern o. Ä. hineinschreiben – Issues sind öffentlich.
+
+        *English: Issues are read by Claude (Anthropic's AI) and summarized for Tom. Please describe step by step what you did, what happened and what you expected. Issues are public – no passwords or private links.*
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Was hast du gemacht?
+      placeholder: "1. Playlist „Autofahrt“ geöffnet\n2. Auf Zufall getippt\n3. …"
+    validations:
+      required: true
+  - type: textarea
+    id: passiert
+    attributes:
+      label: Was ist passiert – und was hast du erwartet?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: AudioSpark-Version
+      placeholder: "z. B. 5.92 – steht in Einstellungen → App"
+    validations:
+      required: true
+  - type: input
+    id: geraet
+    attributes:
+      label: Gerät und Android-Version
+      placeholder: "z. B. Samsung S25 Ultra, Android 16"
+  - type: dropdown
+    id: wo
+    attributes:
+      label: Wo tritt es auf?
+      multiple: true
+      options:
+        - Am Handy
+        - Am Tablet
+        - Im Auto (Android Auto)
+        - HeadSpark-HUD
+        - Streamen (DLNA)

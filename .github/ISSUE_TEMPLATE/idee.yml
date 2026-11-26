@@ -1,0 +1,30 @@
+name: Idee / Wunsch
+description: Eine neue Funktion oder Verbesserung für AudioSpark vorschlagen
+labels: ["idee"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Wer liest das?** AudioSpark wird komplett mit KI entwickelt. Die Issues liest Claude (die KI von Anthropic), fasst die Ideen für Tom zusammen und bewertet sie. **Umgesetzt wird nur, was Tom freigibt.**
+
+        **Tipp:** Beschreib deinen Wunsch so, wie du ihn einer KI erklären würdest – was du machen willst, was dann passieren soll, gern mit einem Beispiel. Deutsch oder Englisch, beides geht.
+
+        *English: Issues are read by Claude (Anthropic's AI), which summarizes ideas for Tom. Only what Tom approves gets built. Describe your idea as you would explain it to an AI.*
+  - type: textarea
+    id: wunsch
+    attributes:
+      label: Was möchtest du?
+      description: Was willst du tun, und was soll dann passieren?
+      placeholder: "Beispiel: Wenn ich im Auto eine Playlist starte, soll sie dort weitermachen, wo ich zuletzt aufgehört habe – nicht beim ersten Titel."
+    validations:
+      required: true
+  - type: textarea
+    id: warum
+    attributes:
+      label: Warum ist dir das wichtig?
+      description: In welcher Situation fehlt dir das? Das hilft beim Abwägen.
+  - type: input
+    id: version
+    attributes:
+      label: AudioSpark-Version (optional)
+      placeholder: "z. B. 5.92 – steht in Einstellungen → App"
